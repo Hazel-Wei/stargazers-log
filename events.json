@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "facebook/react",
+    "url": "https://github.com/facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "starredAt": "2024-01-15"
+  },
+  {
+    "repository": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "description": "Next generation frontend tooling.",
+    "starredAt": "2024-02-08"
+  },
+  {
+    "repository": "microsoft/TypeScript",
+    "url": "https://github.com/microsoft/TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "starredAt": "2024-03-21"
+  }
+]
